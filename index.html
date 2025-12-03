@@ -1,16 +1,157 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<style>
-img {
-    max-width: 100%;
-    max-height: 100vh;
-    height: auto;
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Green Tree Company</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap');
+
+    :root {
+      --text: #f4fff0;
+      --accent: #93ff73;
+      --muted: rgba(255, 255, 255, 0.78);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Outfit', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: #010803;
+      color: var(--text);
+    }
+
+    .hero {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 5vw;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('gtc2.jpg') center / cover no-repeat;
+      transform: scale(1.05);
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(4, 22, 10, 0.85), rgba(2, 39, 15, 0.35));
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      font-size: 0.85rem;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      letter-spacing: -0.03em;
+    }
+
+    p {
+      margin: 0 auto 2rem;
+      font-size: clamp(1rem, 2.4vw, 1.3rem);
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .cta {
+      display: inline-flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .cta a {
+      padding: 0.85rem 1.6rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+      font-size: 1rem;
+    }
+
+    .cta .primary {
+      background: var(--accent);
+      color: #05280d;
+      box-shadow: 0 18px 45px rgba(6, 21, 10, 0.55);
+    }
+
+    .cta .primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .cta .ghost {
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .cta .ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    footer {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 3rem 1.5rem;
+      }
+
+      footer {
+        position: static;
+        margin-top: 2rem;
+        transform: none;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
-<body> 
-  <h1>Green Tree Company</h1>
-  <p>We cut trees, chip and spread</p>
-  <img src="gtc2.jpg" />
+<body>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Tree Care & Land Services</p>
+      <h1>Green Tree Company</h1>
+      <p>We shape, trim, and sustain healthy landscapes with precision crews, modern equipment, and a promise to leave every property greener than we found it.</p>
+      <div class="cta">
+        <a class="primary" href="tel:+15551230000">Call for a Quote</a>
+        <a class="ghost" href="mailto:hello@greentree.co">Email our team</a>
+      </div>
+    </div>
+  </section>
+  <footer>Full-service arborists · Licensed & insured</footer>
 </body>
 </html>
